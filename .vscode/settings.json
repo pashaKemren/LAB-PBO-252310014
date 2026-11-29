@@ -1,4 +1,8 @@
 {
+<<<<<<< HEAD
     "java.debug.settings.onBuildFailureProceed": true,
     "java.configuration.updateBuildConfiguration": "interactive"
+=======
+    "java.debug.settings.onBuildFailureProceed": true
+>>>>>>> f13c1a79cf4ac66d2e55d548ce89db9d1b95ef3f
 }
