@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <projectDescription>
+<<<<<<< HEAD
 	<name>praktikum-mvn</name>
+=======
+	<name>PBO</name>
+>>>>>>> 1ed5b62672824fd7a9ead8d1c99dfa45a77ef4ae
 	<comment></comment>
 	<projects>
 	</projects>
@@ -10,6 +14,7 @@
 			<arguments>
 			</arguments>
 		</buildCommand>
+<<<<<<< HEAD
 		<buildCommand>
 			<name>org.eclipse.m2e.core.maven2Builder</name>
 			<arguments>
@@ -23,6 +28,15 @@
 	<filteredResources>
 		<filter>
 			<id>1796385479628</id>
+=======
+	</buildSpec>
+	<natures>
+		<nature>org.eclipse.jdt.core.javanature</nature>
+	</natures>
+	<filteredResources>
+		<filter>
+			<id>1792113543299</id>
+>>>>>>> 1ed5b62672824fd7a9ead8d1c99dfa45a77ef4ae
 			<name></name>
 			<type>30</type>
 			<matcher>
